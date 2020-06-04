@@ -1,0 +1,6 @@
+Scales of Measurement
+
+In a seminal paper (1946) Stevens created a taxonomy of measurement, which identified four classes of scales—nominal, ordinal, interval, and ratio—distinguishing among them on the basis of the operations that leave the form of the scale invariant. Nominal scales assigned numbers that serve only to distinguish one event or class of events from another (the classic example is the set of numbers used to identify each member of a team); any one-to-one substitution is permissible because player identity is preserved. Ordinal scales of measurement permit a rank ordering of measured events (relative hardness of materials, for example) and will remain invariant under monotonic increasing transformations. Interval scales entail a constant unit of measurement and so permit the calculation of differences between any two values (as for the common scales of temperature) and remain invariant under linear transformations. Ratio scales (the bread and butter of physics) also feature constant units of measurement, but in addition allow the expression of two values as a ratio, since a true zero exists; weight is a good example. Such a scale is invariant under a simple multiplicative transformation.
+
+
+Source : http://web.mit.edu/epl/StevensBiography.pdf
