@@ -4,3 +4,32 @@ In a seminal paper (1946) Stevens created a taxonomy of measurement, which ident
 
 
 Source : http://web.mit.edu/epl/StevensBiography.pdf
+
+Quantitative
+
+Qualitative 
+Categorical 
+
+- Nominal
+- Ordinal
+
+
+1) One Hot Encoding - Binary Encoding
+2) Label Encoding - Integer Encoding
+3) Ordinal Encoding- Integer Encoding
+4) Helmert Encoding
+5) Binary Encoding
+6) Frequency Encoding
+7) Mean Encoding
+8) Weight of Evidence Encoding
+9) Probability Ratio Encoding
+10) Hashing Encoding
+11) Backward Difference Encoding
+12) Leave One Out Encoding
+13) James-Stein Encoding
+14) M-estimator Encoding
+15) Thermometer Encoder (To be updated)
+
+What is One hot encoding
+ 
+A one hot encoding is a representation of categorical variables as binary vectors.This first requires that the categorical values be mapped to integer values. Then, each integer value is represented as a binary vector that is all zero values except the index of the integer, which is marked with a 1
